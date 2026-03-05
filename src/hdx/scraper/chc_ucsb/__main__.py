@@ -58,7 +58,6 @@ def main(
 
         def create_dataset_in_hdx(dataset: Dataset) -> Dataset:
             dataset.create_in_hdx(
-                hxl_update=False,
                 updated_by_script=_UPDATED_BY_SCRIPT,
                 batch=info["batch"],
             )
@@ -95,7 +94,6 @@ def main(
                 dataset.add_update_resources(new_resources, ignore_datasetid=True)
                 dataset.create_in_hdx(
                     remove_additional_resources=True,
-                    hxl_update=False,
                     updated_by_script=_UPDATED_BY_SCRIPT,
                     batch=info["batch"],
                 )
